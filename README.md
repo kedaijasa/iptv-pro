@@ -1,4 +1,4 @@
-# Kedaijasa IPTV PRO v6
+# Kedaijasa IPTV PRO v1
 
 - Player native HTML5 ringan.
 - Saat channel diklik, player mencoba autoplay dengan suara terlebih dahulu.
